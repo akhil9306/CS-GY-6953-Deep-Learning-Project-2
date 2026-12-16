@@ -1,0 +1,36 @@
+$ python sft.py --data gen/rft_r0.jsonl gen/rft_r1.jsonl --output runs/sft
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797186613.467594     210 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+LoRA preset attn4_mlp1: trainable parameters = 955,392 (expected 955,392, cap 1,000,000)
+4680 SFT examples from 1800 training questions
+step 10/294  epoch 0  loss 0.2318
+step 20/294  epoch 0  loss 0.2158
+step 30/294  epoch 0  loss 0.1156
+step 40/294  epoch 0  loss 0.1339
+step 50/294  epoch 0  loss 0.1156
+step 60/294  epoch 0  loss 0.0958
+step 70/294  epoch 0  loss 0.0584
+step 80/294  epoch 0  loss 0.1104
+step 90/294  epoch 0  loss 0.0911
+step 100/294  epoch 0  loss 0.1287
+step 110/294  epoch 0  loss 0.0641
+step 120/294  epoch 0  loss 0.0946
+step 130/294  epoch 0  loss 0.0975
+step 140/294  epoch 0  loss 0.0831
+step 150/294  epoch 1  loss 0.0900
+step 160/294  epoch 1  loss 0.1056
+step 170/294  epoch 1  loss 0.1270
+step 180/294  epoch 1  loss 0.1046
+step 190/294  epoch 1  loss 0.0605
+step 200/294  epoch 1  loss 0.1080
+step 210/294  epoch 1  loss 0.0771
+step 220/294  epoch 1  loss 0.0705
+step 230/294  epoch 1  loss 0.0962
+step 240/294  epoch 1  loss 0.0951
+step 250/294  epoch 1  loss 0.0584
+step 260/294  epoch 1  loss 0.0541
+step 270/294  epoch 1  loss 0.0793
+step 280/294  epoch 1  loss 0.1025
+step 290/294  epoch 1  loss 0.0855
+step 294/294  epoch 1  loss 0.0486
+{'stage': 'sft', 'trainable_parameters': 955392, 'lora': 'attn4_mlp1', 'examples': 4680, 'epochs': 2, 'lr': 0.0002, 'batch': 32, 'micro_batch': 8, 'seed': 42, 'seconds': 439.4841981460004, 'peak_allocated_gib': 7.707342624664307, 'gpu': 'Tesla T4', 'data': ['gen/rft_r0.jsonl', 'gen/rft_r1.jsonl']}

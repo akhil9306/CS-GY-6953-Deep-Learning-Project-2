@@ -1,0 +1,12 @@
+$ python sft.py --data gen/script_sft.jsonl --output runs/sft --epochs 2 --lr 0.0002 --micro_batch 8
+LoRA preset attn4_mlp1: trainable parameters = 955,392 (expected 955,392, cap 1,000,000)
+1200 SFT examples from 1200 training questions
+step 10/76  epoch 0  loss 0.2000
+step 20/76  epoch 0  loss 0.0408
+step 30/76  epoch 0  loss 0.0049
+step 40/76  epoch 1  loss 0.0029
+step 50/76  epoch 1  loss 0.0011
+step 60/76  epoch 1  loss 0.0037
+step 70/76  epoch 1  loss 0.0040
+step 76/76  epoch 1  loss 0.0008
+{'stage': 'sft', 'trainable_parameters': 955392, 'lora': 'attn4_mlp1', 'examples': 1200, 'epochs': 2, 'lr': 0.0002, 'batch': 32, 'micro_batch': 8, 'seed': 42, 'seconds': 86.682390844, 'peak_allocated_gib': 5.126967430114746, 'gpu': 'Tesla T4', 'data': ['gen/script_sft.jsonl']}

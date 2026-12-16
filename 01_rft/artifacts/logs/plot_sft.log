@@ -1,0 +1,2 @@
+$ python analyze.py sftloss --runs SFT round 0=runs/sft_r0 SFT final=runs/sft --out figs/sft_loss.png
+saved figs/sft_loss.png

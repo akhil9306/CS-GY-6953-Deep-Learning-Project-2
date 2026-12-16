@@ -1,0 +1,17 @@
+{
+  "stage": "sft",
+  "trainable_parameters": 955392,
+  "lora": "attn4_mlp1",
+  "examples": 1800,
+  "epochs": 4,
+  "lr": 0.0002,
+  "batch": 32,
+  "micro_batch": 8,
+  "seed": 42,
+  "seconds": 366.26578375400004,
+  "peak_allocated_gib": 6.691243648529053,
+  "gpu": "Tesla T4",
+  "data": [
+    "gen/script_sft.jsonl"
+  ]
+}

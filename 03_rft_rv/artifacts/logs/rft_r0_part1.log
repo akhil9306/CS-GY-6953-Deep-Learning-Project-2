@@ -1,0 +1,106 @@
+$ python rft.py --samples 16 --batch 224 --out gen/rft_r0.jsonl --seed 0 --shard 1 --num_shards 2
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797163453.250048     111 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Variant {'name': 'ideas_12', 'ideas': [1, 2]}; shard 1/2: 900 questions; 16 plain samples (plain prompt only=False), 16 answer-conditioned samples for weak questions; few-shot=True; adapter=None
+  generated 56/148
+  generated 112/148
+  generated 148/148
+  generated 14/900
+  generated 28/900
+  generated 42/900
+  generated 56/900
+  generated 70/900
+  generated 84/900
+  generated 98/900
+  generated 112/900
+  generated 126/900
+  generated 140/900
+  generated 154/900
+  generated 168/900
+  generated 182/900
+  generated 196/900
+  generated 210/900
+  generated 224/900
+  generated 238/900
+  generated 252/900
+  generated 266/900
+  generated 280/900
+  generated 294/900
+  generated 308/900
+  generated 322/900
+  generated 336/900
+  generated 350/900
+  generated 364/900
+  generated 378/900
+  generated 392/900
+  generated 406/900
+  generated 420/900
+  generated 434/900
+  generated 448/900
+  generated 462/900
+  generated 476/900
+  generated 490/900
+  generated 504/900
+  generated 518/900
+  generated 532/900
+  generated 546/900
+  generated 560/900
+  generated 574/900
+  generated 588/900
+  generated 602/900
+  generated 616/900
+  generated 630/900
+  generated 644/900
+  generated 658/900
+  generated 672/900
+  generated 686/900
+  generated 700/900
+  generated 714/900
+  generated 728/900
+  generated 742/900
+  generated 756/900
+  generated 770/900
+  generated 784/900
+  generated 798/900
+  generated 812/900
+  generated 826/900
+  generated 840/900
+  generated 854/900
+  generated 868/900
+  generated 882/900
+  generated 896/900
+  generated 900/900
+Answer-conditioned sampling for 378 weak questions
+  generated 14/378
+  generated 28/378
+  generated 42/378
+  generated 56/378
+  generated 70/378
+  generated 84/378
+  generated 98/378
+  generated 112/378
+  generated 126/378
+  generated 140/378
+  generated 154/378
+  generated 168/378
+  generated 182/378
+  generated 196/378
+  generated 210/378
+  generated 224/378
+  generated 238/378
+  generated 252/378
+  generated 266/378
+  generated 280/378
+  generated 294/378
+  generated 308/378
+  generated 322/378
+  generated 336/378
+  generated 350/378
+  generated 364/378
+  generated 378/378
+Done in 4555s; peak mem 10.1 GiB
+   easy: plain sample accuracy 95.6%, questions with >=1 kept trace 100.0%
+ medium: plain sample accuracy 76.6%, questions with >=1 kept trace 100.0%
+   hard: plain sample accuracy 47.2%, questions with >=1 kept trace 98.7%
+counts: {'covered_easy': 299, 'covered_hard': 308, 'covered_medium': 289, 'kept_digit_level': 0, 'kept_hint': 227, 'kept_plain': 1411, 'kept_verified': 502, 'questions_easy': 299, 'questions_hard': 312, 'questions_medium': 289, 'rejected_hint': 391, 'weak_questions': 378, 'weak_rescued': 223}
+Kept 1638 traces -> gen/rft_r0.jsonl.part1

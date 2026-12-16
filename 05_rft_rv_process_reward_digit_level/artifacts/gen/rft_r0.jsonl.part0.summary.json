@@ -1,0 +1,22 @@
+{
+  "rejected_plain": 8,
+  "rejected_hint": 432,
+  "weak_rescued": 208,
+  "kept_plain": 1435,
+  "kept_digit_level": 522,
+  "kept_verified": 480,
+  "covered_hard": 283,
+  "questions_hard": 288,
+  "correct_hard": 2377,
+  "samples_hard": 5096,
+  "covered_easy": 301,
+  "questions_easy": 301,
+  "correct_easy": 4113,
+  "samples_easy": 4816,
+  "kept_hint": 210,
+  "covered_medium": 311,
+  "questions_medium": 311,
+  "correct_medium": 3535,
+  "samples_medium": 4976,
+  "weak_questions": 356
+}

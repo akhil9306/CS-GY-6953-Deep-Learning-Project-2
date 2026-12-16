@@ -1,0 +1,11 @@
+$ python tests.py
+ starter_qv8:   540,672 trainable params
+  attn4_mlp1:   955,392 trainable params
+      all_r1:   549,888 trainable params
+       attn7:   946,176 trainable params
+        mlp2:   829,440 trainable params
+train: 1800 rows, patterns ['(N - N) * N', 'N * N', 'N * N - N', 'N + N', 'N + N * N', 'N - N']
+validation: 300 rows, patterns ['(N - N) * N', 'N * N', 'N * N - N', 'N + N', 'N + N * N', 'N - N']
+test: 600 rows, patterns ['(N - N) * N', 'N * N', 'N * N - N', 'N + N', 'N + N * N', 'N - N']
+variant: {'name': 'ideas_12', 'ideas': [1, 2]} | ideas [1, 2]
+All tests passed.

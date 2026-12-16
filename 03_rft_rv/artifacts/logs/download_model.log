@@ -1,0 +1,4 @@
+$ python -c from transformers import AutoModelForCausalLM as M, AutoTokenizer as T; n="Qwen/Qwen2.5-0.5B-Instruct"; T.from_pretrained(n); M.from_pretrained(n); print("model cached")
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797163432.499477      66 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+model cached

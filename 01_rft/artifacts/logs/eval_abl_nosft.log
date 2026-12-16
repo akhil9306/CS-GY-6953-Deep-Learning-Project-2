@@ -1,0 +1,18 @@
+$ python predict.py --adapter runs/abl_nosft/adapter --data data/validation.csv --output results/abl_nosft_val.csv
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796724454.220490     251 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Adapter: runs/abl_nosft/adapter; LoRA (trainable) parameters: 955,392
+Inference: 300 questions in 22s on Tesla T4
+===== runs/abl_nosft/adapter on validation.csv =====
+     all: 94.67% (n=300)
+    easy: 100.00% (n=100)
+  medium: 100.00% (n=100)
+    hard: 84.00% (n=100)
+   pattern: (N - N) * N         100.00% (n=50)
+   pattern: N * N               100.00% (n=50)
+   pattern: N * N - N           68.00% (n=50)
+   pattern: N + N               100.00% (n=50)
+   pattern: N + N * N           100.00% (n=50)
+   pattern: N - N               100.00% (n=50)
+invalid/missing FINAL: 0
+Saved 300 predictions to results/abl_nosft_val.csv

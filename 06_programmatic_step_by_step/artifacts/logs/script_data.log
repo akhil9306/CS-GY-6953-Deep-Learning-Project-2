@@ -1,0 +1,3 @@
+$ python script_traces.py --out gen/script_sft.jsonl --check_tokens
+1800/1800 script solutions match their training labels (dropped: [])
+completion tokens: max 110, mean 52.9 (limit 128)

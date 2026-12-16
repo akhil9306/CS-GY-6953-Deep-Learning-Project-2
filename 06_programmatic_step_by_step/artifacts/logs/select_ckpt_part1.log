@@ -1,0 +1,6 @@
+$ python eval_checkpoints.py --run runs/grpo --batch 64 --shard 1 --num_shards 2
+    checkpoint-100: all 98.33% | easy 100.00% | medium 98.00% | hard 97.00%
+    checkpoint-200: all 98.67% | easy 100.00% | medium 100.00% | hard 96.00%
+    checkpoint-300: all 98.67% | easy 100.00% | medium 100.00% | hard 96.00%
+    checkpoint-400: all 98.67% | easy 100.00% | medium 100.00% | hard 96.00%
+    checkpoint-500: all 98.67% | easy 100.00% | medium 100.00% | hard 96.00%

@@ -1,0 +1,4 @@
+$ python script_traces.py --out gen/script_sft.jsonl --check_tokens --grpo_out gen/grpo_train.csv
+format compact: 1800/1800 script solutions match their training labels (dropped: []); SFT questions: 1200
+GRPO questions: 600 -> gen/grpo_train.csv (disjoint from the SFT questions)
+completion tokens: max 53, mean 23.6 (limit 128)

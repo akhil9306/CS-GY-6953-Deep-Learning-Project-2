@@ -1,0 +1,14 @@
+$ python eval_checkpoints.py --run runs/grpo --merge --num_shards 2
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797174950.882688     354 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+     checkpoint-50: all 99.00% | hard 97.00%
+    checkpoint-100: all 99.33% | hard 98.00%
+    checkpoint-150: all 98.33% | hard 95.00%
+    checkpoint-200: all 99.00% | hard 97.00%
+    checkpoint-250: all 99.33% | hard 98.00%
+    checkpoint-300: all 99.00% | hard 98.00%
+    checkpoint-350: all 99.00% | hard 98.00%
+    checkpoint-400: all 99.00% | hard 97.00%
+    checkpoint-450: all 99.00% | hard 97.00%
+    checkpoint-500: all 99.00% | hard 97.00%
+BEST: runs/grpo/checkpoint-250 (99.33%)

@@ -1,0 +1,15 @@
+$ python eval_checkpoints.py --run runs/grpo
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796735984.630796     474 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+     checkpoint-50: all 97.33% | easy 99.00% | medium 100.00% | hard 93.00%
+    checkpoint-100: all 98.00% | easy 99.00% | medium 100.00% | hard 95.00%
+    checkpoint-150: all 98.33% | easy 100.00% | medium 100.00% | hard 95.00%
+    checkpoint-200: all 99.33% | easy 100.00% | medium 100.00% | hard 98.00%
+    checkpoint-250: all 99.33% | easy 100.00% | medium 100.00% | hard 98.00%
+    checkpoint-300: all 99.00% | easy 100.00% | medium 100.00% | hard 97.00%
+    checkpoint-350: all 99.33% | easy 100.00% | medium 100.00% | hard 98.00%
+    checkpoint-400: all 98.33% | easy 100.00% | medium 100.00% | hard 95.00%
+    checkpoint-450: all 98.67% | easy 100.00% | medium 100.00% | hard 96.00%
+    checkpoint-500: all 98.67% | easy 100.00% | medium 100.00% | hard 96.00%
+           adapter: all 98.67% | easy 100.00% | medium 100.00% | hard 96.00%
+BEST: {'checkpoint': 'runs/grpo/checkpoint-350', 'all': 0.9933333333333333, 'easy': 1.0, 'medium': 1.0, 'hard': 0.98}

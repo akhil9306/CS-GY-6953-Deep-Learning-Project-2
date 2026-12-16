@@ -1,0 +1,16 @@
+$ python predict.py --adapter runs/grpo/best_adapter --data data/validation.csv --output results/final_val.csv --batch 64
+Adapter: runs/grpo/best_adapter; LoRA (trainable) parameters: 955,392
+Inference: 300 questions in 18s on Tesla T4
+===== runs/grpo/best_adapter on validation.csv =====
+     all: 98.33% (n=300)
+    easy: 99.00% (n=100)
+  medium: 99.00% (n=100)
+    hard: 97.00% (n=100)
+   pattern: (N - N) * N         100.00% (n=50)
+   pattern: N * N               98.00% (n=50)
+   pattern: N * N - N           94.00% (n=50)
+   pattern: N + N               98.00% (n=50)
+   pattern: N + N * N           100.00% (n=50)
+   pattern: N - N               100.00% (n=50)
+invalid/missing FINAL: 0
+Saved 300 predictions to results/final_val.csv

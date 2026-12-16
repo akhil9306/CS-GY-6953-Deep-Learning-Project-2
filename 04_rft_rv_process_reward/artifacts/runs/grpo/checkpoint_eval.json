@@ -1,0 +1,565 @@
+{
+  "results": [
+    {
+      "checkpoint": "runs/grpo/checkpoint-50",
+      "step": 50,
+      "all": 0.99,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.97,
+      "report": {
+        "all": {
+          "acc": 0.99,
+          "n": 300
+        },
+        "easy": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N - N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "medium": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "hard": {
+          "acc": 0.97,
+          "n": 100
+        },
+        "pattern: N * N - N": {
+          "acc": 0.94,
+          "n": 50
+        },
+        "pattern: N + N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: N + N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: (N - N) * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "invalid_format": 0
+      }
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-100",
+      "step": 100,
+      "all": 0.9866666666666667,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.96,
+      "report": {
+        "all": {
+          "acc": 0.9866666666666667,
+          "n": 300
+        },
+        "easy": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N - N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "medium": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "hard": {
+          "acc": 0.96,
+          "n": 100
+        },
+        "pattern: N * N - N": {
+          "acc": 0.94,
+          "n": 50
+        },
+        "pattern: N + N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: N + N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: (N - N) * N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "invalid_format": 0
+      }
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-150",
+      "step": 150,
+      "all": 0.99,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.97,
+      "report": {
+        "all": {
+          "acc": 0.99,
+          "n": 300
+        },
+        "easy": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N - N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "medium": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "hard": {
+          "acc": 0.97,
+          "n": 100
+        },
+        "pattern: N * N - N": {
+          "acc": 0.96,
+          "n": 50
+        },
+        "pattern: N + N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: N + N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: (N - N) * N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "invalid_format": 0
+      }
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-200",
+      "step": 200,
+      "all": 0.99,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.97,
+      "report": {
+        "all": {
+          "acc": 0.99,
+          "n": 300
+        },
+        "easy": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N - N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "medium": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "hard": {
+          "acc": 0.97,
+          "n": 100
+        },
+        "pattern: N * N - N": {
+          "acc": 0.96,
+          "n": 50
+        },
+        "pattern: N + N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: N + N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: (N - N) * N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "invalid_format": 0
+      }
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-250",
+      "step": 250,
+      "all": 0.9833333333333333,
+      "easy": 1.0,
+      "medium": 0.99,
+      "hard": 0.96,
+      "report": {
+        "all": {
+          "acc": 0.9833333333333333,
+          "n": 300
+        },
+        "easy": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N - N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "medium": {
+          "acc": 0.99,
+          "n": 100
+        },
+        "pattern: N * N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "hard": {
+          "acc": 0.96,
+          "n": 100
+        },
+        "pattern: N * N - N": {
+          "acc": 0.94,
+          "n": 50
+        },
+        "pattern: N + N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: N + N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: (N - N) * N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "invalid_format": 0
+      }
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-300",
+      "step": 300,
+      "all": 0.9933333333333333,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.98,
+      "report": {
+        "all": {
+          "acc": 0.9933333333333333,
+          "n": 300
+        },
+        "easy": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N - N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "medium": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "hard": {
+          "acc": 0.98,
+          "n": 100
+        },
+        "pattern: N * N - N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "pattern: N + N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: N + N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: (N - N) * N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "invalid_format": 0
+      }
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-350",
+      "step": 350,
+      "all": 0.99,
+      "easy": 1.0,
+      "medium": 0.99,
+      "hard": 0.98,
+      "report": {
+        "all": {
+          "acc": 0.99,
+          "n": 300
+        },
+        "easy": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N - N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "medium": {
+          "acc": 0.99,
+          "n": 100
+        },
+        "pattern: N * N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "hard": {
+          "acc": 0.98,
+          "n": 100
+        },
+        "pattern: N * N - N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "pattern: N + N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: N + N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: (N - N) * N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "invalid_format": 0
+      }
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-400",
+      "step": 400,
+      "all": 0.9933333333333333,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.98,
+      "report": {
+        "all": {
+          "acc": 0.9933333333333333,
+          "n": 300
+        },
+        "easy": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N - N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "medium": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "hard": {
+          "acc": 0.98,
+          "n": 100
+        },
+        "pattern: N * N - N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "pattern: N + N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: N + N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: (N - N) * N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "invalid_format": 0
+      }
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-450",
+      "step": 450,
+      "all": 0.9933333333333333,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.98,
+      "report": {
+        "all": {
+          "acc": 0.9933333333333333,
+          "n": 300
+        },
+        "easy": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N - N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "medium": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "hard": {
+          "acc": 0.98,
+          "n": 100
+        },
+        "pattern: N * N - N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "pattern: N + N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: N + N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: (N - N) * N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "invalid_format": 0
+      }
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-500",
+      "step": 500,
+      "all": 0.9933333333333333,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.98,
+      "report": {
+        "all": {
+          "acc": 0.9933333333333333,
+          "n": 300
+        },
+        "easy": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N - N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "medium": {
+          "acc": 1.0,
+          "n": 100
+        },
+        "pattern: N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "hard": {
+          "acc": 0.98,
+          "n": 100
+        },
+        "pattern: N * N - N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "pattern: N + N * N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: N + N": {
+          "acc": 1.0,
+          "n": 50
+        },
+        "pattern: (N - N) * N": {
+          "acc": 0.98,
+          "n": 50
+        },
+        "invalid_format": 0
+      }
+    }
+  ],
+  "best": {
+    "checkpoint": "runs/grpo/checkpoint-500",
+    "step": 500,
+    "all": 0.9933333333333333,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.98,
+    "report": {
+      "all": {
+        "acc": 0.9933333333333333,
+        "n": 300
+      },
+      "easy": {
+        "acc": 1.0,
+        "n": 100
+      },
+      "pattern: N - N": {
+        "acc": 1.0,
+        "n": 50
+      },
+      "medium": {
+        "acc": 1.0,
+        "n": 100
+      },
+      "pattern: N * N": {
+        "acc": 1.0,
+        "n": 50
+      },
+      "hard": {
+        "acc": 0.98,
+        "n": 100
+      },
+      "pattern: N * N - N": {
+        "acc": 0.98,
+        "n": 50
+      },
+      "pattern: N + N * N": {
+        "acc": 1.0,
+        "n": 50
+      },
+      "pattern: N + N": {
+        "acc": 1.0,
+        "n": 50
+      },
+      "pattern: (N - N) * N": {
+        "acc": 0.98,
+        "n": 50
+      },
+      "invalid_format": 0
+    }
+  }
+}

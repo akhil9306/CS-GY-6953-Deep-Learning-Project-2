@@ -1,0 +1,1802 @@
+{
+  "train_0000": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0002": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0007": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0028": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0035": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0040": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0043": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0046": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0050": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0058": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0071": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0084": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0088": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0094": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0100": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0106": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0111": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0120": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0123": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0128": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0135": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0138": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0145": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0152": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0155": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0159": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0171": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0178": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0180": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0182": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0184": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0186": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0191": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0199": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0208": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0210": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0213": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0220": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0223": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0225": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0227": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0232": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0239": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0242": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0248": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0254": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0260": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0263": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0266": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0272": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0285": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0297": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0303": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0307": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0313": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0317": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0323": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0328": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0336": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0346": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0357": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0369": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0379": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0385": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0392": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0398": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0402": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0405": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0411": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0416": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0419": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0423": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0432": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0440": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0448": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0451": {
+    "correct": 7,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0459": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0466": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0468": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0474": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0483": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0487": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0499": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0512": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0525": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0528": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0545": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0551": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0557": {
+    "correct": 3,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0560": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0594": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0599": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0608": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0622": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0630": {
+    "correct": 7,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0637": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0647": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0658": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0668": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0671": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0675": {
+    "correct": 7,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0680": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0684": {
+    "correct": 7,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0699": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0702": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0718": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0722": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0724": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0729": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0737": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0741": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0750": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0755": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0759": {
+    "correct": 2,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0764": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0766": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0771": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0777": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0786": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0791": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0795": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0799": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0803": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0808": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0811": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0815": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0819": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0821": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0824": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0826": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0828": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0832": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0836": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0846": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0848": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0850": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0857": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0861": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0864": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0868": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0875": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0878": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0885": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0888": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0894": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0896": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0901": {
+    "correct": 6,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0907": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0910": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0913": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0917": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0921": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0923": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0925": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0931": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0933": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0938": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0942": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0946": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0951": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0955": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0963": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0968": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_0978": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0983": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0988": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_0992": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0995": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_0998": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1002": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1006": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1008": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1011": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1017": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1022": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1026": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1031": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1035": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1042": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1049": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1069": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1073": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1078": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1085": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1089": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1091": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1095": {
+    "correct": 4,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1100": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1102": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1142": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1154": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1166": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1178": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1180": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1193": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1205": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1208": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1212": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1218": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1221": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1224": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1243": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1249": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1253": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1256": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1260": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1266": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1270": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1272": {
+    "correct": 2,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1276": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1283": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1297": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1304": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1309": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1317": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1326": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1335": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1340": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1349": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1353": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1360": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1367": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1375": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1377": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1389": {
+    "correct": 6,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1395": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1399": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1404": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1411": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1414": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1425": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1427": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1431": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1439": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1441": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1447": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1451": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1456": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1462": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1468": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1470": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1472": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1474": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1479": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1484": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1486": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1488": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1490": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1498": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1504": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1506": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1509": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1512": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1516": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1519": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1523": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1531": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1533": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1535": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1541": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1548": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1552": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1557": {
+    "correct": 1,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1559": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1562": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1564": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1567": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1571": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1573": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1576": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1579": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1586": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1591": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1598": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1600": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1610": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1614": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1616": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1628": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1646": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1665": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1670": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1685": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1692": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1705": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1717": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1722": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1727": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1740": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1745": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1758": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1761": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1768": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1770": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1778": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1783": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "medium"
+  },
+  "train_1786": {
+    "correct": 2,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1789": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  },
+  "train_1791": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "easy"
+  },
+  "train_1794": {
+    "correct": 8,
+    "n": 8,
+    "invalid": 0,
+    "difficulty": "hard"
+  }
+}

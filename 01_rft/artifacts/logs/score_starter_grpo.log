@@ -1,0 +1,13 @@
+$ python analyze.py score --pred starter/grpo_validation.csv --data data/validation.csv --out results/starter_grpo_val.metrics.json
+===== starter/grpo_validation.csv =====
+     all: 47.00% (n=300)
+    easy: 96.00% (n=100)
+  medium: 43.00% (n=100)
+    hard: 2.00% (n=100)
+   pattern: (N - N) * N         4.00% (n=50)
+   pattern: N * N               82.00% (n=50)
+   pattern: N * N - N           0.00% (n=50)
+   pattern: N + N               98.00% (n=50)
+   pattern: N + N * N           4.00% (n=50)
+   pattern: N - N               94.00% (n=50)
+invalid/missing FINAL: 0

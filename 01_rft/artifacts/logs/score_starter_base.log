@@ -1,0 +1,13 @@
+$ python analyze.py score --pred starter/base_validation.csv --data data/validation.csv --out results/starter_base_val.metrics.json
+===== starter/base_validation.csv =====
+     all: 46.67% (n=300)
+    easy: 95.00% (n=100)
+  medium: 42.00% (n=100)
+    hard: 3.00% (n=100)
+   pattern: (N - N) * N         4.00% (n=50)
+   pattern: N * N               80.00% (n=50)
+   pattern: N * N - N           2.00% (n=50)
+   pattern: N + N               98.00% (n=50)
+   pattern: N + N * N           4.00% (n=50)
+   pattern: N - N               92.00% (n=50)
+invalid/missing FINAL: 2

@@ -1,0 +1,12 @@
+$ python eval_checkpoints.py --run runs/grpo --batch 64 --merge --num_shards 2
+     checkpoint-50: all 98.33% | hard 96.00%
+    checkpoint-100: all 98.33% | hard 96.00%
+    checkpoint-150: all 98.33% | hard 96.00%
+    checkpoint-200: all 98.33% | hard 96.00%
+    checkpoint-250: all 98.00% | hard 95.00%
+    checkpoint-300: all 98.00% | hard 96.00%
+    checkpoint-350: all 98.00% | hard 96.00%
+    checkpoint-400: all 98.33% | hard 97.00%
+    checkpoint-450: all 98.33% | hard 97.00%
+    checkpoint-500: all 98.33% | hard 97.00%
+BEST: runs/grpo/checkpoint-500 (98.33%)

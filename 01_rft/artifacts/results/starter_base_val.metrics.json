@@ -1,0 +1,43 @@
+{
+  "all": {
+    "acc": 0.4666666666666667,
+    "n": 300
+  },
+  "easy": {
+    "acc": 0.95,
+    "n": 100
+  },
+  "pattern: N - N": {
+    "acc": 0.92,
+    "n": 50
+  },
+  "medium": {
+    "acc": 0.42,
+    "n": 100
+  },
+  "pattern: N * N": {
+    "acc": 0.8,
+    "n": 50
+  },
+  "hard": {
+    "acc": 0.03,
+    "n": 100
+  },
+  "pattern: N * N - N": {
+    "acc": 0.02,
+    "n": 50
+  },
+  "pattern: N + N * N": {
+    "acc": 0.04,
+    "n": 50
+  },
+  "pattern: N + N": {
+    "acc": 0.98,
+    "n": 50
+  },
+  "pattern: (N - N) * N": {
+    "acc": 0.04,
+    "n": 50
+  },
+  "invalid_format": 2
+}

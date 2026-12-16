@@ -1,0 +1,2 @@
+$ python analyze.py curves --runs Main: SFT init, shaped reward=runs/grpo No SFT=runs/abl_nosft Starter reward=runs/abl_starter_reward G=4=runs/abl_g4 Starter baseline=starter/run --out figs/grpo_curves.png
+saved figs/grpo_curves.png

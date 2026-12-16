@@ -1,0 +1,43 @@
+$ python rft.py --adapter runs/sft/adapter --plain --samples 8 --keep 0 --hint_samples 0 --batch 224 --out gen/rft_r2.jsonl --seed 2 --shard 1 --num_shards 2
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797168575.904769     236 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Variant {'name': 'ideas_123', 'ideas': [1, 2, 3]}; shard 1/2: 900 questions; 8 plain samples (plain prompt only=True), 0 answer-conditioned samples for weak questions; few-shot=False; adapter=runs/sft/adapter
+  generated 28/900
+  generated 56/900
+  generated 84/900
+  generated 112/900
+  generated 140/900
+  generated 168/900
+  generated 196/900
+  generated 224/900
+  generated 252/900
+  generated 280/900
+  generated 308/900
+  generated 336/900
+  generated 364/900
+  generated 392/900
+  generated 420/900
+  generated 448/900
+  generated 476/900
+  generated 504/900
+  generated 532/900
+  generated 560/900
+  generated 588/900
+  generated 616/900
+  generated 644/900
+  generated 672/900
+  generated 700/900
+  generated 728/900
+  generated 756/900
+  generated 784/900
+  generated 812/900
+  generated 840/900
+  generated 868/900
+  generated 896/900
+  generated 900/900
+Done in 498s; peak mem 3.1 GiB
+   easy: plain sample accuracy 96.6%, questions with >=1 kept trace 0.0%
+ medium: plain sample accuracy 99.1%, questions with >=1 kept trace 0.0%
+   hard: plain sample accuracy 88.5%, questions with >=1 kept trace 0.0%
+counts: {'covered_easy': 0, 'covered_hard': 0, 'covered_medium': 0, 'questions_easy': 299, 'questions_hard': 312, 'questions_medium': 289, 'weak_questions': 0}
+Kept 0 traces -> gen/rft_r2.jsonl.part1

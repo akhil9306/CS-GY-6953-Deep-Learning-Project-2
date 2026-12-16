@@ -1,0 +1,12 @@
+$ python analyze.py table --metrics Frozen base (starter prompt)=results/starter_base_val.metrics.json Supplied GRPO baseline=results/starter_grpo_val.metrics.json Frozen base (our prompt)=results/base_ourprompt_val.metrics.json SFT only (RFT warm start)=results/sft_val.metrics.json Final: SFT + GRPO=results/final_val.metrics.json GRPO main @ step 150=results/grpo_step150_val.metrics.json Ablation: GRPO w/o SFT=results/abl_nosft_val.metrics.json Ablation: starter reward=results/abl_starter_reward_val.metrics.json Ablation: G=4=results/abl_g4_val.metrics.json
+| Model | Overall | Easy | Medium | Hard | Invalid |
+|---|---|---|---|---|---|
+| Frozen base (starter prompt) | 46.7% | 95.0% | 42.0% | 3.0% | 2 |
+| Supplied GRPO baseline | 47.0% | 96.0% | 43.0% | 2.0% | 0 |
+| Frozen base (our prompt) | 37.7% | 59.0% | 26.0% | 28.0% | 89 |
+| SFT only (RFT warm start) | 97.3% | 99.0% | 100.0% | 93.0% | 1 |
+| Final: SFT + GRPO | 99.3% | 100.0% | 100.0% | 98.0% | 0 |
+| GRPO main @ step 150 | 98.3% | 100.0% | 100.0% | 95.0% | 0 |
+| Ablation: GRPO w/o SFT | 94.7% | 100.0% | 100.0% | 84.0% | 0 |
+| Ablation: starter reward | 98.0% | 99.0% | 100.0% | 95.0% | 0 |
+| Ablation: G=4 | 98.3% | 99.0% | 100.0% | 96.0% | 0 |

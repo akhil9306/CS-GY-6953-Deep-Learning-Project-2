@@ -1,0 +1,6 @@
+$ python rft.py --merge --num_shards 2 --out gen/rft_r1.jsonl
+   easy: plain sample accuracy 91.1%, questions with >=1 kept trace 100.0%
+ medium: plain sample accuracy 97.9%, questions with >=1 kept trace 100.0%
+   hard: plain sample accuracy 80.1%, questions with >=1 kept trace 100.0%
+counts: {'covered_easy': 600, 'covered_hard': 600, 'covered_medium': 600, 'kept_digit_level': 1072, 'kept_hint': 318, 'kept_plain': 3206, 'kept_verified': 1018, 'questions_easy': 600, 'questions_hard': 600, 'questions_medium': 600, 'rejected_hint': 194, 'rejected_plain': 1, 'weak_questions': 390, 'weak_rescued': 318}
+Merged 2 parts: 3524 traces -> gen/rft_r1.jsonl

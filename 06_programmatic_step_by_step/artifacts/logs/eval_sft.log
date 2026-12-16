@@ -1,0 +1,16 @@
+$ python predict.py --adapter runs/sft/adapter --data data/validation.csv --output results/sft_val.csv --batch 64
+Adapter: runs/sft/adapter; LoRA (trainable) parameters: 955,392
+Inference: 300 questions in 33s on Tesla T4
+===== runs/sft/adapter on validation.csv =====
+     all: 98.00% (n=300)
+    easy: 100.00% (n=100)
+  medium: 100.00% (n=100)
+    hard: 94.00% (n=100)
+   pattern: (N - N) * N         100.00% (n=50)
+   pattern: N * N               100.00% (n=50)
+   pattern: N * N - N           88.00% (n=50)
+   pattern: N + N               100.00% (n=50)
+   pattern: N + N * N           100.00% (n=50)
+   pattern: N - N               100.00% (n=50)
+invalid/missing FINAL: 0
+Saved 300 predictions to results/sft_val.csv

@@ -1,0 +1,57 @@
+$ python rft.py --adapter runs/sft_r0/adapter --samples 8 --batch 224 --out gen/rft_r1.jsonl --seed 1 --shard 0 --num_shards 2
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797167326.742305     175 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Variant {'name': 'ideas_123', 'ideas': [1, 2, 3]}; shard 0/2: 900 questions; 8 plain samples (plain prompt only=False), 16 answer-conditioned samples for weak questions; few-shot=False; adapter=runs/sft_r0/adapter
+  generated 112/122
+  generated 122/122
+  generated 28/900
+  generated 56/900
+  generated 84/900
+  generated 112/900
+  generated 140/900
+  generated 168/900
+  generated 196/900
+  generated 224/900
+  generated 252/900
+  generated 280/900
+  generated 308/900
+  generated 336/900
+  generated 364/900
+  generated 392/900
+  generated 420/900
+  generated 448/900
+  generated 476/900
+  generated 504/900
+  generated 532/900
+  generated 560/900
+  generated 588/900
+  generated 616/900
+  generated 644/900
+  generated 672/900
+  generated 700/900
+  generated 728/900
+  generated 756/900
+  generated 784/900
+  generated 812/900
+  generated 840/900
+  generated 868/900
+  generated 896/900
+  generated 900/900
+Answer-conditioned sampling for 153 weak questions
+  generated 14/153
+  generated 28/153
+  generated 42/153
+  generated 56/153
+  generated 70/153
+  generated 84/153
+  generated 98/153
+  generated 112/153
+  generated 126/153
+  generated 140/153
+  generated 153/153
+Done in 777s; peak mem 3.2 GiB
+   easy: plain sample accuracy 94.1%, questions with >=1 kept trace 100.0%
+ medium: plain sample accuracy 97.5%, questions with >=1 kept trace 100.0%
+   hard: plain sample accuracy 81.6%, questions with >=1 kept trace 100.0%
+counts: {'covered_easy': 301, 'covered_hard': 288, 'covered_medium': 311, 'kept_digit_level': 0, 'kept_hint': 135, 'kept_plain': 1646, 'kept_verified': 550, 'questions_easy': 301, 'questions_hard': 288, 'questions_medium': 311, 'rejected_hint': 68, 'rejected_plain': 1, 'weak_questions': 153, 'weak_rescued': 134}
+Kept 1781 traces -> gen/rft_r1.jsonl.part0

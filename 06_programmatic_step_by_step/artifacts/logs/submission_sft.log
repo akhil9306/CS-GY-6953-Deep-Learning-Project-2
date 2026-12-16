@@ -1,0 +1,4 @@
+$ python predict.py --adapter runs/sft/adapter --data data/test.csv --output submission_sft.csv --batch 64
+Adapter: runs/sft/adapter; LoRA (trainable) parameters: 955,392
+Inference: 600 questions in 67s on Tesla T4
+Saved 600 predictions to submission_sft.csv

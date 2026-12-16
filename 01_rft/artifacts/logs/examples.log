@@ -1,0 +1,50 @@
+$ python analyze.py examples --pred results/final_val.jsonl --k 2
+
+######## EASY - SUCCESS (100 total)
+--- 30 + 98  (gold 128, predicted 128)
+30 + 98 = 128
+FINAL: 128
+--- 58 - 13  (gold 45, predicted 45)
+58 - 13 = 45
+FINAL: 45
+
+######## EASY - FAILURE (0 total)
+
+######## MEDIUM - SUCCESS (100 total)
+--- 27 + 5 * 6  (gold 57, predicted 57)
+27 + 5 * 6 = 27 + 30
+27 + 30 = 57
+FINAL: 57
+--- 49 + 2 * 4  (gold 57, predicted 57)
+49 + 2 * 4 = 49 + 8
+49 + 8 = 57
+FINAL: 57
+
+######## MEDIUM - FAILURE (0 total)
+
+######## HARD - SUCCESS (98 total)
+--- (65 - 38) * 5  (gold 135, predicted 135)
+65 - 38 = 27
+27 * 5 = 27 * 5 + 0
+27 * 5 = 135
+FINAL: 135
+--- (51 - 50) * 7  (gold 7, predicted 7)
+51 - 50 = 1
+1 * 7 = 7
+FINAL: 7
+
+######## HARD - FAILURE (2 total)
+--- 78 * 97 - 68  (gold 7498, predicted 7298)
+78 * 97 = 78 * 90 + 78 * 7
+78 * 90 = 6820
+78 * 7 = 546
+6820 + 546 = 7366
+7366 - 68 = 7298
+FINAL: 7298
+--- 57 * 79 - 22  (gold 4481, predicted 4581)
+57 * 79 = 57 * 70 + 57 * 9
+57 * 70 = 4090
+57 * 9 = 513
+4090 + 513 = 4603
+4603 - 22 = 4581
+FINAL: 4581

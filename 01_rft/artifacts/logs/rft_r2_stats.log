@@ -1,0 +1,66 @@
+$ python rft.py --adapter runs/sft/adapter --samples 8 --keep 0 --batch 256 --out gen/rft_r2.jsonl --seed 2
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796730352.629703     348 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Sampling 8 traces x 1800 questions; few-shot=False; adapter=runs/sft/adapter
+  generated 32/1800
+  generated 64/1800
+  generated 96/1800
+  generated 128/1800
+  generated 160/1800
+  generated 192/1800
+  generated 224/1800
+  generated 256/1800
+  generated 288/1800
+  generated 320/1800
+  generated 352/1800
+  generated 384/1800
+  generated 416/1800
+  generated 448/1800
+  generated 480/1800
+  generated 512/1800
+  generated 544/1800
+  generated 576/1800
+  generated 608/1800
+  generated 640/1800
+  generated 672/1800
+  generated 704/1800
+  generated 736/1800
+  generated 768/1800
+  generated 800/1800
+  generated 832/1800
+  generated 864/1800
+  generated 896/1800
+  generated 928/1800
+  generated 960/1800
+  generated 992/1800
+  generated 1024/1800
+  generated 1056/1800
+  generated 1088/1800
+  generated 1120/1800
+  generated 1152/1800
+  generated 1184/1800
+  generated 1216/1800
+  generated 1248/1800
+  generated 1280/1800
+  generated 1312/1800
+  generated 1344/1800
+  generated 1376/1800
+  generated 1408/1800
+  generated 1440/1800
+  generated 1472/1800
+  generated 1504/1800
+  generated 1536/1800
+  generated 1568/1800
+  generated 1600/1800
+  generated 1632/1800
+  generated 1664/1800
+  generated 1696/1800
+  generated 1728/1800
+  generated 1760/1800
+  generated 1792/1800
+  generated 1800/1800
+Done in 962s; peak mem 3.4 GiB
+   easy: sample accuracy 99.4%, questions with >=1 correct trace 100.0%
+ medium: sample accuracy 98.0%, questions with >=1 correct trace 100.0%
+   hard: sample accuracy 89.5%, questions with >=1 correct trace 99.3%
+Kept 0 traces -> gen/rft_r2.jsonl

@@ -1,0 +1,18 @@
+$ python predict.py --data data/validation.csv --output results/base_ourprompt_val.csv
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796723273.085859     209 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Adapter: (none: frozen base model); LoRA (trainable) parameters: 0
+Inference: 300 questions in 10s on Tesla T4
+===== base on validation.csv =====
+     all: 37.67% (n=300)
+    easy: 59.00% (n=100)
+  medium: 26.00% (n=100)
+    hard: 28.00% (n=100)
+   pattern: (N - N) * N         46.00% (n=50)
+   pattern: N * N               34.00% (n=50)
+   pattern: N * N - N           10.00% (n=50)
+   pattern: N + N               44.00% (n=50)
+   pattern: N + N * N           18.00% (n=50)
+   pattern: N - N               74.00% (n=50)
+invalid/missing FINAL: 89
+Saved 300 predictions to results/base_ourprompt_val.csv

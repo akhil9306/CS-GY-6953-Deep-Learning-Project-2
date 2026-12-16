@@ -1,0 +1,88 @@
+{
+  "results": [
+    {
+      "checkpoint": "runs/grpo/checkpoint-50",
+      "all": 0.9733333333333334,
+      "easy": 0.99,
+      "medium": 1.0,
+      "hard": 0.93
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-100",
+      "all": 0.98,
+      "easy": 0.99,
+      "medium": 1.0,
+      "hard": 0.95
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-150",
+      "all": 0.9833333333333333,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.95
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-200",
+      "all": 0.9933333333333333,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.98
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-250",
+      "all": 0.9933333333333333,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.98
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-300",
+      "all": 0.99,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.97
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-350",
+      "all": 0.9933333333333333,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.98
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-400",
+      "all": 0.9833333333333333,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.95
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-450",
+      "all": 0.9866666666666667,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.96
+    },
+    {
+      "checkpoint": "runs/grpo/checkpoint-500",
+      "all": 0.9866666666666667,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.96
+    },
+    {
+      "checkpoint": "runs/grpo/adapter",
+      "all": 0.9866666666666667,
+      "easy": 1.0,
+      "medium": 1.0,
+      "hard": 0.96
+    }
+  ],
+  "best": {
+    "checkpoint": "runs/grpo/checkpoint-350",
+    "all": 0.9933333333333333,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.98
+  }
+}

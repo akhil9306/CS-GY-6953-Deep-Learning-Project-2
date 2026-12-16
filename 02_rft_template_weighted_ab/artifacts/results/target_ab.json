@@ -1,0 +1,32 @@
+{
+  "A s42 (main run)": {
+    "checkpoint": "runs/grpo/checkpoint-350",
+    "exact_step": true,
+    "target": 48,
+    "target_n": 50,
+    "others": 250,
+    "others_n": 250,
+    "fixed": 0,
+    "broken": 0
+  },
+  "B s42": {
+    "checkpoint": "runs/tgtB_s42/checkpoint-350",
+    "exact_step": true,
+    "target": 47,
+    "target_n": 50,
+    "others": 248,
+    "others_n": 250,
+    "fixed": 0,
+    "broken": 3
+  },
+  "B s43": {
+    "checkpoint": "runs/tgtB_s43/checkpoint-350",
+    "exact_step": true,
+    "target": 47,
+    "target_n": 50,
+    "others": 249,
+    "others_n": 250,
+    "fixed": 0,
+    "broken": 2
+  }
+}

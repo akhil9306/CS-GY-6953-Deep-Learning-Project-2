@@ -1,0 +1,27 @@
+$ python sft.py --data gen/rft_r0.jsonl --output runs/sft_r0
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797167006.957024     152 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+LoRA preset attn4_mlp1: trainable parameters = 955,392 (expected 955,392, cap 1,000,000)
+3285 SFT examples from 1791 training questions
+step 10/206  epoch 0  loss 0.2076
+step 20/206  epoch 0  loss 0.1273
+step 30/206  epoch 0  loss 0.1715
+step 40/206  epoch 0  loss 0.0705
+step 50/206  epoch 0  loss 0.0884
+step 60/206  epoch 0  loss 0.0620
+step 70/206  epoch 0  loss 0.1930
+step 80/206  epoch 0  loss 0.0810
+step 90/206  epoch 0  loss 0.0825
+step 100/206  epoch 0  loss 0.0883
+step 110/206  epoch 1  loss 0.0718
+step 120/206  epoch 1  loss 0.0803
+step 130/206  epoch 1  loss 0.0794
+step 140/206  epoch 1  loss 0.0854
+step 150/206  epoch 1  loss 0.0923
+step 160/206  epoch 1  loss 0.0802
+step 170/206  epoch 1  loss 0.1126
+step 180/206  epoch 1  loss 0.0740
+step 190/206  epoch 1  loss 0.1125
+step 200/206  epoch 1  loss 0.0859
+step 206/206  epoch 1  loss 0.0752
+{'stage': 'sft', 'trainable_parameters': 955392, 'lora': 'attn4_mlp1', 'examples': 3285, 'epochs': 2, 'lr': 0.0002, 'batch': 32, 'micro_batch': 8, 'seed': 42, 'seconds': 307.1886496420002, 'peak_allocated_gib': 7.0477294921875, 'gpu': 'Tesla T4', 'data': ['gen/rft_r0.jsonl']}

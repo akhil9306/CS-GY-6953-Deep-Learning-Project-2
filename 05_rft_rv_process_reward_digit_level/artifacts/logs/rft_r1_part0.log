@@ -1,0 +1,72 @@
+$ python rft.py --adapter runs/sft_r0/adapter --samples 8 --batch 176 --out gen/rft_r1.jsonl --seed 1 --shard 0 --num_shards 2
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797185627.746952     172 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Variant {'name': 'ideas_1234', 'ideas': [1, 2, 3, 4]}; shard 0/2: 900 questions; 8 plain samples (plain prompt only=False), 16 answer-conditioned samples for weak questions; few-shot=False; adapter=runs/sft_r0/adapter
+  generated 88/122
+  generated 122/122
+  generated 22/900
+  generated 44/900
+  generated 66/900
+  generated 88/900
+  generated 110/900
+  generated 132/900
+  generated 154/900
+  generated 176/900
+  generated 198/900
+  generated 220/900
+  generated 242/900
+  generated 264/900
+  generated 286/900
+  generated 308/900
+  generated 330/900
+  generated 352/900
+  generated 374/900
+  generated 396/900
+  generated 418/900
+  generated 440/900
+  generated 462/900
+  generated 484/900
+  generated 506/900
+  generated 528/900
+  generated 550/900
+  generated 572/900
+  generated 594/900
+  generated 616/900
+  generated 638/900
+  generated 660/900
+  generated 682/900
+  generated 704/900
+  generated 726/900
+  generated 748/900
+  generated 770/900
+  generated 792/900
+  generated 814/900
+  generated 836/900
+  generated 858/900
+  generated 880/900
+  generated 900/900
+Answer-conditioned sampling for 196 weak questions
+  generated 11/196
+  generated 22/196
+  generated 33/196
+  generated 44/196
+  generated 55/196
+  generated 66/196
+  generated 77/196
+  generated 88/196
+  generated 99/196
+  generated 110/196
+  generated 121/196
+  generated 132/196
+  generated 143/196
+  generated 154/196
+  generated 165/196
+  generated 176/196
+  generated 187/196
+  generated 196/196
+Done in 873s; peak mem 2.9 GiB
+   easy: plain sample accuracy 91.6%, questions with >=1 kept trace 100.0%
+ medium: plain sample accuracy 97.3%, questions with >=1 kept trace 100.0%
+   hard: plain sample accuracy 81.0%, questions with >=1 kept trace 100.0%
+counts: {'covered_easy': 301, 'covered_hard': 288, 'covered_medium': 311, 'kept_digit_level': 571, 'kept_hint': 160, 'kept_plain': 1603, 'kept_verified': 507, 'questions_easy': 301, 'questions_hard': 288, 'questions_medium': 311, 'rejected_hint': 96, 'rejected_plain': 1, 'weak_questions': 196, 'weak_rescued': 160}
+Kept 1763 traces -> gen/rft_r1.jsonl.part0

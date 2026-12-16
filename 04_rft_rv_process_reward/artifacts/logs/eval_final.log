@@ -1,0 +1,18 @@
+$ python predict.py --adapter runs/grpo/best_adapter --data data/validation.csv --output results/final_val.csv
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797174263.475780     376 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Adapter: runs/grpo/best_adapter; LoRA (trainable) parameters: 955,392
+Inference: 300 questions in 49s on Tesla T4
+===== runs/grpo/best_adapter on validation.csv =====
+     all: 99.33% (n=300)
+    easy: 100.00% (n=100)
+  medium: 100.00% (n=100)
+    hard: 98.00% (n=100)
+   pattern: (N - N) * N         98.00% (n=50)
+   pattern: N * N               100.00% (n=50)
+   pattern: N * N - N           98.00% (n=50)
+   pattern: N + N               100.00% (n=50)
+   pattern: N + N * N           100.00% (n=50)
+   pattern: N - N               100.00% (n=50)
+invalid/missing FINAL: 0
+Saved 300 predictions to results/final_val.csv

@@ -1,0 +1,18 @@
+$ python predict.py --adapter runs/tgtB_s43/checkpoint-350 --data data/validation.csv --output results/ab_tgtB_s43_val.csv
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797085007.249170     189 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Adapter: runs/tgtB_s43/checkpoint-350; LoRA (trainable) parameters: 955,392
+Inference: 300 questions in 48s on Tesla T4
+===== runs/tgtB_s43/checkpoint-350 on validation.csv =====
+     all: 98.67% (n=300)
+    easy: 100.00% (n=100)
+  medium: 100.00% (n=100)
+    hard: 96.00% (n=100)
+   pattern: (N - N) * N         98.00% (n=50)
+   pattern: N * N               100.00% (n=50)
+   pattern: N * N - N           94.00% (n=50)
+   pattern: N + N               100.00% (n=50)
+   pattern: N + N * N           100.00% (n=50)
+   pattern: N - N               100.00% (n=50)
+invalid/missing FINAL: 0
+Saved 300 predictions to results/ab_tgtB_s43_val.csv
