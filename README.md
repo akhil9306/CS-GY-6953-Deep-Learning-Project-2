@@ -4,8 +4,7 @@
 
 We adapt the frozen **Qwen2.5-0.5B-Instruct** with a LoRA adapter of **955,392 trainable parameters**
 (under the 1M cap) to solve integer arithmetic questions. Training has two stages: a supervised warm
-start on the model's own label-verified reasoning traces, then **GRPO**. The full write-up is in
-[`report/main.pdf`](report/main.pdf).
+start on the model's own label-verified reasoning traces, then **GRPO**.
 
 ## Results
 
@@ -48,18 +47,18 @@ Folder 03 uses ideas 1 and 2, folder 04 uses ideas 1, 2 and 3, and folder 05 use
 
 Inside each folder:
 
-| Path                              | Contents                                                                                   |
-| --------------------------------- | ------------------------------------------------------------------------------------------ |
-| `README.md`                     | Detailed description of that experiment's pipeline and settings                            |
-| `*.ipynb`                       | The Kaggle notebook used for the run                                                       |
-| `data/`, `starter/`           | Competition data and the unmodified starter code                                           |
-| `artifacts/`                    | Everything the Kaggle run produced, as downloaded                                          |
-| `artifacts/logs/`               | Log of every pipeline step (sampling, SFT, GRPO, checkpoint selection, prediction)         |
-| `artifacts/results/`            | Validation predictions (`*_val.jsonl`, `*_val.csv`) and metrics (`*.metrics.json`)   |
-| `artifacts/runs/`               | Training statistics and histories, plus GRPO checkpoints or SFT adapters where saved       |
-| `artifacts/gen/`                | Per-question pass rates and, where saved, the generated SFT traces                         |
-| `artifacts/final_adapter/`      | The selected LoRA adapter                                                                  |
-| `artifacts/submission.csv`      | Test-set predictions of that run                                                           |
+| Path                         | Contents                                                                                 |
+| ---------------------------- | ---------------------------------------------------------------------------------------- |
+| `README.md`                | Detailed description of that experiment's pipeline and settings                          |
+| `*.ipynb`                  | The Kaggle notebook used for the run                                                     |
+| `data/`, `starter/`      | Competition data and the unmodified starter code                                         |
+| `artifacts/`               | Everything the Kaggle run produced, as downloaded                                        |
+| `artifacts/logs/`          | Log of every pipeline step (sampling, SFT, GRPO, checkpoint selection, prediction)       |
+| `artifacts/results/`       | Validation predictions (`*_val.jsonl`, `*_val.csv`) and metrics (`*.metrics.json`) |
+| `artifacts/runs/`          | Training statistics and histories, plus GRPO checkpoints or SFT adapters where saved     |
+| `artifacts/gen/`           | Per-question pass rates and, where saved, the generated SFT traces                       |
+| `artifacts/final_adapter/` | The selected LoRA adapter                                                                |
+| `artifacts/submission.csv` | Test-set predictions of that run                                                         |
 
 `02_rft_template_weighted_ab` is the exception: its A/B results are in `artifacts/`, while the RFT
 adapter, results and pass rates it started from came with its code and are in `runs/`, `results/` and
@@ -89,11 +88,11 @@ Every folder was run on **Kaggle with GPU T4 ×2 and Internet on**:
 
 The notebooks call the orchestration script, which runs every step and skips steps that are already done:
 
-| Folders                         | Orchestration script                                                                                        |
-| ------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| `01_rft`, `03` to `05`    | `run_t4x2.py`                                                                                             |
-| `02_rft_template_weighted_ab` | `target_ab.py` (reuses the SFT adapter and pass rates of the RFT run, in its `runs/` and `gen/`)      |
-| `06`, `07`                  | `run_script.py`                                                                                           |
+| Folders                         | Orchestration script                                                                                   |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| `01_rft`, `03` to `05`    | `run_t4x2.py`                                                                                        |
+| `02_rft_template_weighted_ab` | `target_ab.py` (reuses the SFT adapter and pass rates of the RFT run, in its `runs/` and `gen/`) |
+| `06`, `07`                  | `run_script.py`                                                                                      |
 
 On any machine with one or two NVIDIA GPUs, `python run_t4x2.py --smoke` (or `run_script.py --smoke`)
 runs a short end-to-end test.
